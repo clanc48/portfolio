@@ -25,6 +25,10 @@ GALLERIES = {
         ("blackridge-mill-creek-addition.svg", "Historic stone residence with contemporary addition"),
         ("br-mc-002", "Preserved historic stone elevation"),
         ("br-mc-003", "Contemporary steel and glass addition beside the stone house"),
+        ("br-mc-004", "Open-plan living room within the contemporary addition"),
+        ("br-mc-005-alt", "Exterior view of the glazed connection between old and new"),
+        ("br-mc-005", "Interior transition between historic masonry and contemporary construction"),
+        ("br-mc-006", "Close-up of historic masonry meeting modern steel and glass"),
     ],
 }
 
@@ -55,3 +59,28 @@ def with_galleries(projects):
                                  if (photo := _photo(key, caption)) is not None]}
         for project in projects
     ]
+
+
+# Alternate compositions are explicitly separate from the outstanding original briefs.
+SECTION_MEDIA = {
+    "services.html": [
+        ("br-co-001", "Custom residence under construction"),
+        ("br-co-003", "Precision oak timber joinery"),
+    ],
+    "process.html": [
+        ("br-co-002", "Architectural planning with drawings and a scale model"),
+        ("br-co-004-alt", "Material samples and drawings in the design studio"),
+        ("br-co-004", "Natural stone, oak and metal material selection"),
+        ("br-co-005", "Construction site supervision"),
+    ],
+    "contact.html": [
+        ("br-co-006-alt", "Collaborative project planning around a studio table"),
+        ("br-co-006", "Architect and prospective homeowners discussing plans"),
+    ],
+}
+
+
+def section_media(template_name):
+    photos = [photo for key, caption in SECTION_MEDIA.get(template_name, [])
+              if (photo := _photo(key, caption)) is not None]
+    return {"hero_photo": photos[0] if photos else None, "section_photos": photos[1:]}

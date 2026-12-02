@@ -1,5 +1,5 @@
 from django.shortcuts import render
-from .project_media import with_galleries
+from .project_media import with_galleries, section_media
 
 PROJECTS = [
     {"name":"Ridge House","type":"Custom home","detail":"4,800 sq ft · mountain site","note":"Stone, blackened timber, and long western views."},
@@ -9,12 +9,12 @@ PROJECTS = [
 
 def page(template_name, **context):
     def view(request):
-        return render(request, template_name, context)
+        return render(request, template_name, {**context, **section_media(template_name)})
     return view
 
 def contact(request):
     submitted = request.method == "POST"
-    return render(request, "contact.html", {"submitted": submitted})
+    return render(request, "contact.html", {"submitted": submitted, **section_media("contact.html")})
 
 def projects(request):
     return render(request, "projects.html", {"projects": with_galleries(PROJECTS)})
