@@ -1,4 +1,5 @@
 from django.shortcuts import render
+from .project_media import with_galleries
 
 PROJECTS = [
     {"name":"Ridge House","type":"Custom home","detail":"4,800 sq ft · mountain site","note":"Stone, blackened timber, and long western views."},
@@ -16,4 +17,4 @@ def contact(request):
     return render(request, "contact.html", {"submitted": submitted})
 
 def projects(request):
-    return render(request, "projects.html", {"projects": PROJECTS})
+    return render(request, "projects.html", {"projects": with_galleries(PROJECTS)})

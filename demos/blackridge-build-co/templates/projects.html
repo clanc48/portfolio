@@ -1,3 +1,22 @@
-{% extends "base.html" %}{% block title %}Projects | Blackridge Build Co.{% endblock %}{% block description %}Selected custom-home and renovation case studies from Blackridge Build Co.{% endblock %}{% block content %}
+{% extends "base.html" %}
+{% load static %}
+{% block title %}Projects | Blackridge Build Co.{% endblock %}
+{% block description %}Selected fictional custom-home and renovation case studies from Blackridge Build Co.{% endblock %}
+{% block extra_head %}<link rel="stylesheet" href="{% static 'project-gallery.css' %}">{% endblock %}
+{% block content %}
 <section class="page-hero page-hero--projects container"><p class="eyebrow">Selected work</p><h1>Projects</h1><p class="hero-copy">A portfolio organized around site constraints, material choices, and the lived experience each home needed to support.</p></section>
-<section class="page-shell"><div class="container"><div class="case-list">{% for project in projects %}<article class="case-row"><div><span class="eyebrow">{{ project.type }}</span><h2>{{ project.name }}</h2></div><div><strong>{{ project.detail }}</strong><p>{{ project.note }}</p></div></article>{% endfor %}</div></div></section>{% endblock %}
+<section class="page-shell"><div class="container">
+<p class="gallery-disclosure">Fictional architectural concepts and illustrative imagery; not completed client projects.</p>
+<div class="case-list">{% for project in projects %}
+<article class="project-case">
+<div class="case-row"><div><span class="eyebrow">{{ project.type }}</span><h2>{{ project.name }}</h2></div><div><strong>{{ project.detail }}</strong><p>{{ project.note }}</p></div></div>
+{% if project.gallery %}<div class="case-gallery" aria-label="{{ project.name }} concept gallery">
+{% for photo in project.gallery %}<figure>
+<picture>{% if photo.avif %}<source type="image/avif" srcset="{{ photo.avif }}" sizes="(max-width: 620px) calc(100vw - 40px), (max-width: 1000px) 48vw, 560px">{% endif %}
+<img src="{{ photo.src }}"{% if photo.webp %} srcset="{{ photo.webp }}" sizes="(max-width: 620px) calc(100vw - 40px), (max-width: 1000px) 48vw, 560px"{% endif %} width="{{ photo.width }}" height="{{ photo.height }}" alt="{{ photo.caption }}" loading="lazy" decoding="async">
+</picture><figcaption>{{ photo.caption }}</figcaption>
+</figure>{% endfor %}
+</div>{% endif %}
+</article>{% endfor %}</div>
+<p class="gallery-cta"><a class="button" href="/contact/">Start a project</a></p>
+</div></section>{% endblock %}

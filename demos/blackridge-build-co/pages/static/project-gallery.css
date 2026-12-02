@@ -1,0 +1,11 @@
+/* Responsive project photography; intentionally independent of the homepage. */
+.gallery-disclosure{font-size:.875rem;color:#57534e;margin:0 0 2rem}
+.project-case{padding-bottom:3rem}
+.case-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.25rem}
+.case-gallery figure{margin:0;min-width:0}
+.case-gallery picture{display:block;background:#d6cbb8;overflow:hidden;aspect-ratio:8/5}
+.case-gallery img{display:block;width:100%;height:100%;object-fit:cover}
+.case-gallery figcaption{font-size:.85rem;line-height:1.5;margin-top:.55rem;color:#57534e}
+.gallery-cta{margin:0}.gallery-cta .button{color:#fff;background:var(--ink)}
+.gallery-cta .button:focus-visible{outline:3px solid var(--bronze);outline-offset:4px}
+@media(max-width:620px){.case-gallery{grid-template-columns:1fr;gap:1rem}.project-case{padding-bottom:2rem}}
