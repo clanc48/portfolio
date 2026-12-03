@@ -3,7 +3,8 @@
  let { children } = $props();
  const schema={"@context":"https://schema.org","@type":"SoftwareApplication","name":"OrbitStack","applicationCategory":"DeveloperApplication","description":"Portfolio demo SaaS platform.","url":"https://example.com/"};
 </script>
-<svelte:head>\n <link rel="icon" href="/media/brand/favicon.svg" type="image/svg+xml" />
+<svelte:head>
+ <link rel="icon" href="/media/brand/favicon.svg" type="image/svg+xml" />
  <meta name="description" content="Portfolio-demo infrastructure SaaS for deploys, observability, environments, and operational control." />
  <script type="application/ld+json">{JSON.stringify(schema)}</script>
 </svelte:head>
