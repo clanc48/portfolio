@@ -1,6 +1,7 @@
 <script setup lang="ts">
 const schema={"@context":"https://schema.org","@type":"Hotel","name":"The Alder House","description":"Portfolio demo boutique hotel.","url":"https://example.com/"};
 useHead({
+  link:[{rel:'icon',type:'image/svg+xml',href:'/media/favicon.svg'}],
   meta:[{name:'description',content:'Portfolio-demo boutique hotel focused on quiet rooms, local experiences, and thoughtful hospitality.'}],
   script:[{type:'application/ld+json',innerHTML:JSON.stringify(schema)}]
 })
@@ -9,7 +10,7 @@ useHead({
   <div>
     <a class="skipLink" href="#main">Skip to content</a>
     <header class="header container">
-      <NuxtLink class="brand" to="/"><span class="monogram">A</span><span>THE ALDER HOUSE<small>A QUIETER KIND OF LUXURY</small></span></NuxtLink>
+      <NuxtLink class="brand" to="/"><img src="/media/brand-logo.svg" alt="The Alder House logo" style="height:56px;max-width:240px;width:auto;display:block"></NuxtLink>
       <nav class="nav" aria-label="Primary"><NuxtLink to="/rooms">Rooms</NuxtLink><NuxtLink to="/experiences">Experiences</NuxtLink><NuxtLink to="/journal">Journal</NuxtLink></nav>
       <NuxtLink class="button" to="/book">Book your stay</NuxtLink>
     </header>
