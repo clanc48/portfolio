@@ -4,10 +4,15 @@
 .skip-link{position:absolute;left:-9999px}.skip-link:focus{left:16px;top:16px;z-index:100;background:white;color:var(--ink);padding:10px 14px}.content-grid a{color:var(--blue);font-weight:700}.area-layout{display:grid;grid-template-columns:1.2fr .8fr;gap:28px;padding:64px 0}.zip-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.zip-grid span{padding:14px;background:var(--sky);border-radius:10px}.review-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;padding:64px 0}.review-grid blockquote{margin:0;background:white;border:1px solid #dce9f0;border-radius:16px;padding:28px;font:500 1.18rem/1.6 var(--display)}.review-grid cite{display:block;margin-top:18px;font:500 .82rem var(--sans);color:#5d7182}.form-layout{display:grid;grid-template-columns:1.15fr .85fr;gap:32px;padding:64px 0}.form-layout form{display:grid;gap:16px}.form-layout label{display:grid;gap:6px;font-weight:600}.form-layout input,.form-layout select,.form-layout textarea{padding:12px;border:1px solid #b9d1df;border-radius:8px;font:inherit}.form-layout fieldset{border:1px solid #b9d1df;border-radius:10px;padding:14px}.form-layout fieldset label{display:inline-flex;align-items:center;gap:7px;margin-right:16px}.success{padding:28px;background:#e8fff8;border:1px solid #8cd8c4;border-radius:14px}
 @media(max-width:820px){.site-header{flex-wrap:wrap;padding:18px 0}.site-header nav{order:3;width:100%;overflow:auto}.site-header>.button{display:none}.hero-grid{grid-template-columns:1fr;padding:64px 0}.service-grid,.content-grid,.area-layout,.review-grid,.form-layout{grid-template-columns:1fr}.zip-grid{grid-template-columns:1fr 1fr}.footer-grid{display:block}.actions{flex-wrap:wrap}}
 /* Audited page media */
-.hero{background-image:linear-gradient(90deg,rgba(248,250,252,.97) 0 42%,rgba(248,250,252,.72) 68%,rgba(248,250,252,.2)),url('media/clearspring-hero.svg');background-position:center;background-size:cover;background-repeat:no-repeat}
-.trust-panel{background-image:linear-gradient(rgba(255,255,255,.92),rgba(255,255,255,.92)),url('media/clearspring-truck.svg');background-position:center;background-size:cover}
+.hero{background-image:linear-gradient(90deg,rgba(248,250,252,.97) 0 42%,rgba(248,250,252,.72) 68%,rgba(248,250,252,.2)),url('media/clearspring-faucet-repair.webp');background-position:center;background-size:cover;background-repeat:no-repeat}
+.trust-panel{background-image:linear-gradient(rgba(255,255,255,.92),rgba(255,255,255,.92)),url('media/clearspring-bathroom.webp');background-position:center;background-size:cover}
 .page-hero--services,.page-hero--areas,.page-hero--reviews,.page-hero--request{background-position:center;background-size:cover;background-repeat:no-repeat}
-.page-hero--services{background-image:linear-gradient(90deg,rgba(248,250,252,.96),rgba(248,250,252,.62)),url('media/clearspring-service-1.svg')}
+.page-hero--services{background-image:linear-gradient(90deg,rgba(248,250,252,.96),rgba(248,250,252,.62)),url('media/clearspring-service-2.webp')}
 .page-hero--areas{background-image:linear-gradient(90deg,rgba(248,250,252,.96),rgba(248,250,252,.62)),url('media/clearspring-area.svg')}
 .page-hero--reviews{background-image:linear-gradient(90deg,rgba(248,250,252,.96),rgba(248,250,252,.62)),url('media/clearspring-review.svg')}
 .page-hero--request{background-image:linear-gradient(90deg,rgba(248,250,252,.96),rgba(248,250,252,.62)),url('media/clearspring-cta.svg')}
+
+
+/* Brand wordmark sizing */
+.brand-lockup{display:block;width:auto;height:48px;max-width:270px;object-fit:contain}
+@media(max-width:820px){.brand-lockup{height:42px;max-width:240px}}

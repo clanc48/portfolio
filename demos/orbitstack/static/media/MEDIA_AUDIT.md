@@ -23,3 +23,9 @@ Production demo media inventory for the `wave-4-build-qualification` portfolio b
 - `orbit-solutions.svg` — supporting visual 5.
 - `orbit-docs.svg` — supporting visual 6.
 - `orbit-cta.svg` — CTA / conversion visual.
+
+## Photo media and brand identity refresh
+
+Integrated optimized local WebP photography: orbit-pipeline.webp, orbit-operations-dashboard.webp, orbit-data-center.webp.
+
+Brand assets: `brand/logo-symbol.svg` (standalone mark), `brand/wordmark.svg` (header lockup), and `brand/favicon.svg`. The header uses the wordmark and the browser tab uses the favicon.

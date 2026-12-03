@@ -23,3 +23,9 @@ Production demo media inventory for the `wave-4-build-qualification` portfolio b
 - `opentable-volunteer.svg` — supporting visual 5.
 - `opentable-community.svg` — supporting visual 6.
 - `opentable-donate.svg` — CTA / conversion visual.
+
+## Photo media and brand identity refresh
+
+Integrated optimized local WebP photography: opentable-program-2.webp, opentable-food-pantry.webp, opentable-community-garden.webp.
+
+Brand assets: `brand/logo-symbol.svg` (standalone mark), `brand/wordmark.svg` (header lockup), and `brand/favicon.svg`. The header uses the wordmark and the browser tab uses the favicon.

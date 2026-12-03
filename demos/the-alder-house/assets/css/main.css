@@ -4,12 +4,17 @@
 .skipLink{position:absolute;left:-9999px}.skipLink:focus{left:16px;top:16px;z-index:100;background:#fff;color:var(--moss);padding:10px 14px}.roomCatalog,.experienceGrid,.journalGrid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;padding-bottom:80px}.roomCard,.experienceCard,.journalCard{background:#fff;border:1px solid #d5cbbf}.roomVisual{height:280px;background:linear-gradient(145deg,#8a7765,#c8b49f)}.roomBody,.experienceCard,.journalCard{padding:26px}.amenities{display:flex;flex-wrap:wrap;gap:8px}.amenities span{font-size:.75rem;border:1px solid #c9bdae;padding:7px 9px}.bookingLayout{display:grid;grid-template-columns:1.15fr .85fr;gap:34px;padding-bottom:80px}.bookingForm{display:grid;grid-template-columns:1fr 1fr;gap:16px}.bookingForm label{display:grid;gap:6px;font-weight:600}.bookingForm label.full{grid-column:1/-1}.bookingForm input,.bookingForm select,.bookingForm textarea{padding:12px;border:1px solid #bdb1a3;background:white;font:inherit}.bookingForm button{grid-column:1/-1;border:0}.status{grid-column:1/-1;padding:14px;background:#e5eadf;border:1px solid #9da98f}@media(max-width:820px){.roomCatalog,.experienceGrid,.journalGrid,.bookingLayout,.bookingForm{grid-template-columns:1fr}.bookingForm label.full,.bookingForm button,.status{grid-column:auto}}
 
 /* Audited page media */
-.heroImage{background-image:linear-gradient(180deg,transparent 35%,rgba(46,56,46,.35)),url('/media/alder-hero.svg');background-position:center;background-size:cover}
-.room{background-position:center;background-size:cover;color:#fff;position:relative;isolation:isolate}.room:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 30%,rgba(46,56,46,.72));z-index:-1}.room:nth-child(1){background-image:url('/media/alder-room-1.svg')}.room:nth-child(2){background-image:url('/media/alder-room-2.svg')}
-.experienceBand{background-image:linear-gradient(rgba(46,56,46,.82),rgba(46,56,46,.82)),url('/media/alder-experience.svg');background-position:center;background-size:cover}
+.heroImage{background-image:linear-gradient(180deg,transparent 35%,rgba(46,56,46,.35)),url('/media/alder-sitting-room.webp');background-position:center;background-size:cover}
+.room{background-position:center;background-size:cover;color:#fff;position:relative;isolation:isolate}.room:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 30%,rgba(46,56,46,.72));z-index:-1}.room:nth-child(1){background-image:url('/media/alder-guest-bedroom.webp')}.room:nth-child(2){background-image:url('/media/alder-room-2.webp')}
+.experienceBand{background-image:linear-gradient(rgba(46,56,46,.82),rgba(46,56,46,.82)),url('/media/alder-sitting-room.webp');background-position:center;background-size:cover}
 .pageHero--rooms,.pageHero--experiences,.pageHero--journal,.pageHero--book{background-position:center;background-size:cover;background-repeat:no-repeat}
-.pageHero--rooms{background-image:linear-gradient(90deg,rgba(248,245,238,.96),rgba(248,245,238,.55)),url('/media/alder-room-1.svg')}
-.pageHero--experiences{background-image:linear-gradient(90deg,rgba(248,245,238,.96),rgba(248,245,238,.55)),url('/media/alder-experience.svg')}
+.pageHero--rooms{background-image:linear-gradient(90deg,rgba(248,245,238,.96),rgba(248,245,238,.55)),url('/media/alder-guest-bedroom.webp')}
+.pageHero--experiences{background-image:linear-gradient(90deg,rgba(248,245,238,.96),rgba(248,245,238,.55)),url('/media/alder-sitting-room.webp')}
 .pageHero--journal{background-image:linear-gradient(90deg,rgba(248,245,238,.96),rgba(248,245,238,.55)),url('/media/alder-journal.svg')}
 .pageHero--book{background-image:linear-gradient(90deg,rgba(248,245,238,.96),rgba(248,245,238,.55)),url('/media/alder-cta.svg')}
-.roomCard:nth-child(1) .roomVisual{background-image:url('/media/alder-room-1.svg');background-size:cover;background-position:center}.roomCard:nth-child(2) .roomVisual{background-image:url('/media/alder-room-2.svg');background-size:cover;background-position:center}.roomCard:nth-child(3) .roomVisual{background-image:url('/media/alder-room-3.svg');background-size:cover;background-position:center}
+.roomCard:nth-child(1) .roomVisual{background-image:url('/media/alder-guest-bedroom.webp');background-size:cover;background-position:center}.roomCard:nth-child(2) .roomVisual{background-image:url('/media/alder-room-2.webp');background-size:cover;background-position:center}.roomCard:nth-child(3) .roomVisual{background-image:url('/media/alder-bedroom-detail.webp');background-size:cover;background-position:center}
+
+
+/* Brand wordmark sizing */
+.brand-lockup{display:block;width:auto;height:48px;max-width:270px;object-fit:contain}
+@media(max-width:820px){.brand-lockup{height:42px;max-width:240px}}

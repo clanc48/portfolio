@@ -23,3 +23,9 @@ Production demo media inventory for the `wave-4-build-qualification` portfolio b
 - `alder-journal.svg` — supporting visual 5.
 - `alder-dining.svg` — supporting visual 6.
 - `alder-cta.svg` — CTA / conversion visual.
+
+## Photo media and brand identity refresh
+
+Integrated optimized local WebP photography: alder-room-2.webp, alder-guest-bedroom.webp, alder-bedroom-detail.webp, alder-sitting-room.webp.
+
+Brand assets: `brand/logo-symbol.svg` (standalone mark), `brand/wordmark.svg` (header lockup), and `brand/favicon.svg`. The header uses the wordmark and the browser tab uses the favicon.

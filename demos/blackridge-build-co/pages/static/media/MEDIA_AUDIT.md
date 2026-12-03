@@ -23,3 +23,9 @@ Production demo media inventory for the `wave-4-build-qualification` portfolio b
 - `blackridge-services.svg` — supporting visual 5.
 - `blackridge-process.svg` — supporting visual 6.
 - `blackridge-contact.svg` — CTA / conversion visual.
+
+## Photo media and brand identity refresh
+
+Integrated optimized local WebP photography: blackridge-pine-hollow-twilight.webp, blackridge-mountain-home.webp, blackridge-winter-home.webp.
+
+Brand assets: `brand/logo-symbol.svg` (standalone mark), `brand/wordmark.svg` (header lockup), and `brand/favicon.svg`. The header uses the wordmark and the browser tab uses the favicon.

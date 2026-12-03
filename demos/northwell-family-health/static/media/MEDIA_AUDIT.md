@@ -23,3 +23,9 @@ Production demo media inventory for the `wave-4-build-qualification` portfolio b
 - `northwell-provider-2.svg` — supporting visual 5.
 - `northwell-provider-3.svg` — supporting visual 6.
 - `northwell-cta.svg` — CTA / conversion visual.
+
+## Photo media and brand identity refresh
+
+Integrated optimized local WebP photography: northwell-care-2.webp, northwell-pediatric-room.webp, northwell-family-consultation.webp.
+
+Brand assets: `brand/logo-symbol.svg` (standalone mark), `brand/wordmark.svg` (header lockup), and `brand/favicon.svg`. The header uses the wordmark and the browser tab uses the favicon.

@@ -23,3 +23,9 @@ Production demo media inventory for the `wave-4-build-qualification` portfolio b
 - `hale-attorney-2.svg` — supporting visual 5.
 - `hale-insights.svg` — supporting visual 6.
 - `hale-consultation.svg` — CTA / conversion visual.
+
+## Photo media and brand identity refresh
+
+Integrated optimized local WebP photography: hale-practice-2.webp, hale-courthouse.webp, hale-conference-room.webp.
+
+Brand assets: `brand/logo-symbol.svg` (standalone mark), `brand/wordmark.svg` (header lockup), and `brand/favicon.svg`. The header uses the wordmark and the browser tab uses the favicon.

@@ -4,11 +4,16 @@
 .skipLink{position:absolute;left:-9999px}.skipLink:focus{left:16px;top:16px;z-index:100;background:#fff;color:#081026;padding:10px 14px}.productGrid,.solutionGrid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;padding-bottom:80px}.productPanel,.solutionCard{background:#0e1730;border:1px solid #ffffff1f;border-radius:16px;padding:28px}.pricingToggle{display:flex;align-items:center;gap:10px;margin-bottom:24px}.pricingToggle button{background:#111b38;color:#fff;border:1px solid #ffffff2a;padding:10px 14px;border-radius:10px;cursor:pointer}.pricingToggle button.active{border-color:var(--cyan);color:#a5f3fc}.pricingGrid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;padding-bottom:80px}.priceCard{border:1px solid #ffffff1f;border-radius:16px;padding:28px;background:#0e1730}.price{font:600 2.5rem var(--mono);color:#a5f3fc}.docsLayout{display:grid;grid-template-columns:.7fr 1.3fr;gap:24px;padding-bottom:80px}.docsNav,.docsResults{background:#0e1730;border:1px solid #ffffff1f;border-radius:16px;padding:22px}.docsSearch{width:100%;padding:12px;border-radius:10px;border:1px solid #ffffff26;background:#081026;color:#fff;font:inherit;margin-bottom:18px}.docItem{padding:14px 0;border-top:1px solid #ffffff14}.docItem code{color:#67e8f9}@media(max-width:820px){.productGrid,.solutionGrid,.pricingGrid,.docsLayout{grid-template-columns:1fr}}
 
 /* Audited page media */
-.terminal{background-image:linear-gradient(rgba(11,18,37,.86),rgba(11,18,37,.86)),url('/media/orbit-dashboard.svg');background-position:center;background-size:cover}
-.architecture{background-image:linear-gradient(rgba(10,19,43,.86),rgba(10,19,43,.86)),url('/media/orbit-solutions.svg');background-position:center;background-size:cover}
-.feature:nth-child(1){background-image:linear-gradient(rgba(17,27,56,.9),rgba(17,27,56,.9)),url('/media/orbit-pipeline.svg');background-size:cover}.feature:nth-child(2){background-image:linear-gradient(rgba(17,27,56,.9),rgba(17,27,56,.9)),url('/media/orbit-health.svg');background-size:cover}.feature:nth-child(3){background-image:linear-gradient(rgba(17,27,56,.9),rgba(17,27,56,.9)),url('/media/orbit-product.svg');background-size:cover}
+.terminal{background-image:linear-gradient(rgba(11,18,37,.86),rgba(11,18,37,.86)),url('/media/orbit-operations-dashboard.webp');background-position:center;background-size:cover}
+.architecture{background-image:linear-gradient(rgba(10,19,43,.86),rgba(10,19,43,.86)),url('/media/orbit-pipeline.webp');background-position:center;background-size:cover}
+.feature:nth-child(1){background-image:linear-gradient(rgba(17,27,56,.9),rgba(17,27,56,.9)),url('/media/orbit-pipeline.svg');background-size:cover}.feature:nth-child(2){background-image:linear-gradient(rgba(17,27,56,.9),rgba(17,27,56,.9)),url('/media/orbit-data-center.webp');background-size:cover}.feature:nth-child(3){background-image:linear-gradient(rgba(17,27,56,.9),rgba(17,27,56,.9)),url('/media/orbit-product.svg');background-size:cover}
 .pageHero--product,.pageHero--solutions,.pageHero--pricing,.pageHero--docs{background-position:center;background-size:cover;background-repeat:no-repeat;color:#fff}
 .pageHero--product{background-image:linear-gradient(90deg,rgba(11,16,38,.95),rgba(11,16,38,.60)),url('/media/orbit-product.svg')}
-.pageHero--solutions{background-image:linear-gradient(90deg,rgba(11,16,38,.95),rgba(11,16,38,.60)),url('/media/orbit-solutions.svg')}
+.pageHero--solutions{background-image:linear-gradient(90deg,rgba(11,16,38,.95),rgba(11,16,38,.60)),url('/media/orbit-pipeline.webp')}
 .pageHero--pricing{background-image:linear-gradient(90deg,rgba(11,16,38,.95),rgba(11,16,38,.60)),url('/media/orbit-cta.svg')}
 .pageHero--docs{background-image:linear-gradient(90deg,rgba(11,16,38,.95),rgba(11,16,38,.60)),url('/media/orbit-docs.svg')}
+
+
+/* Brand wordmark sizing */
+.brand-lockup{display:block;width:auto;height:48px;max-width:270px;object-fit:contain}
+@media(max-width:820px){.brand-lockup{height:42px;max-width:240px}}

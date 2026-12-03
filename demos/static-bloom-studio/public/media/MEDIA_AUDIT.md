@@ -23,3 +23,9 @@ Production demo media inventory for the `wave-4-build-qualification` portfolio b
 - `bloom-services.svg` — supporting visual 5.
 - `bloom-studio.svg` — supporting visual 6.
 - `bloom-cta.svg` — CTA / conversion visual.
+
+## Photo media and brand identity refresh
+
+Integrated optimized local WebP photography: bloom-work-2.webp, bloom-gallery-installation.webp, bloom-campaign-flatlay.webp.
+
+Brand assets: `brand/logo-symbol.svg` (standalone mark), `brand/wordmark.svg` (header lockup), and `brand/favicon.svg`. The header uses the wordmark and the browser tab uses the favicon.

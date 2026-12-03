@@ -23,3 +23,9 @@ Production demo media inventory for the `wave-4-build-qualification` portfolio b
 - `forge-collection.svg` — supporting visual 5.
 - `forge-journal.svg` — supporting visual 6.
 - `forge-support.svg` — CTA / conversion visual.
+
+## Photo media and brand identity refresh
+
+Integrated optimized local WebP photography: forge-product-2.webp, forge-outdoor-gear.webp, forge-hiking-boots.webp.
+
+Brand assets: `brand/logo-symbol.svg` (standalone mark), `brand/wordmark.svg` (header lockup), and `brand/favicon.svg`. The header uses the wordmark and the browser tab uses the favicon.
